@@ -24,6 +24,8 @@ class AppServiceProvider extends ServiceProvider
 
         $this->app->bind(ITaskRepository::class, TaskRepository::class);
         $this->app->bind(ITaskService::class, TaskService::class);
+
+        $this->app->register(\L5Swagger\L5SwaggerServiceProvider::class);
     }
 
     /**
