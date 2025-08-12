@@ -1,0 +1,70 @@
+@api = http://127.0.0.1:8000/api
+
+### Project
+
+### create
+POST {{api}}/projects
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Project Name",
+    "description": "Project Description",
+    "status": "active"
+}
+
+### update
+PUT {{api}}/projects/a38d883a-0b5f-49b5-954f-a9e11317ab82
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Project Name2",
+    "description": "Project Description",
+    "status": "active"
+}
+
+### all
+GET {{api}}/projects
+Accept: application/json
+Content-Type: application/json
+
+### getByID
+GET {{api}}/projects/a38d883a-0b5f-49b5-954f-a9e11317ab82
+Accept: application/json
+Content-Type: application/json
+
+### Task
+### Create
+POST {{api}}/tasks
+Accept: application/json
+Content-Type: application/json
+
+{
+    "proyecto_uuid": "a38d883a-0b5f-49b5-954f-a9e11317ab82",
+    "title": "Task Title",
+    "description": "Task Description",
+    "status": "pending",
+    "priority": "medium",
+    "due_date": "2025-08-05 14:30:00"
+}
+
+### Create
+PUT {{api}}/tasks/041bab4b-3ae9-441d-982d-3cfd0fe30a56
+Accept: application/json
+Content-Type: application/json
+
+{
+    "proyecto_uuid": "a38d883a-0b5f-49b5-954f-a9e11317ab82",
+    "title": "Task Title",
+    "description": "Task Description",
+    "status": "pending",
+    "priority": "medium",
+    "due_date": "2025-08-07 14:30:00"
+}
+
+### all
+GET {{api}}/tasks
+Accept: application/json
+Content-Type: application/json
+

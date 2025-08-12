@@ -1,0 +1,7 @@
+services:
+  db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456789
+    ports:
+      - 3306:3306
